@@ -22,6 +22,13 @@ The project explores Netflix's content catalogue through data cleaning, Explorat
 It transforms raw catalogue data into meaningful insights through a modern dashboard featuring dynamic filters, analytical charts and content exploration tools.
 
 
+## 🌐 Live Demo
+
+🚀 **Explore the interactive dashboard:**
+
+[![Open Dashboard](https://img.shields.io/badge/Streamlit-Live%20Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://netflix-content-analysis-xhl8lceckr3fphyybmfi4r.streamlit.app/)
+
+
 ## 📸 Dashboard Preview
 
 Explore the key features of Netflix Content Intelligence through the screenshots below.
