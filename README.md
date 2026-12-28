@@ -16,6 +16,7 @@ The project explores Netflix's content catalogue through data cleaning, Explorat
 
 It transforms raw catalogue data into meaningful insights through a modern dashboard featuring dynamic filters, analytical charts and content exploration tools.
 
+
 ## 📸 Dashboard Preview
 
 Explore the key features of Netflix Content Intelligence through the screenshots below.
@@ -30,7 +31,7 @@ Explore the key features of Netflix Content Intelligence through the screenshots
 ![Release Trends](screenshots/release-year-analysis.png)
 
 ### 4. 🎭 Genre Analysis
-![Genre Analysis](screenshots/genre-analysis.png)
+![Genre Analysis](screenshots/genre-intelligence.png)
 
 ### 5. 🌍 Content Additions
 ![Content Additions](screenshots/content-additions.png)
@@ -40,6 +41,7 @@ Explore the key features of Netflix Content Intelligence through the screenshots
 
 ### 7. 📈 Statistical Insights
 ![Statistical Insights](screenshots/statistical-analysis.png)
+
 
 ## 🚀 Dashboard Features
 
