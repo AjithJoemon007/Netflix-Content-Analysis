@@ -195,10 +195,14 @@ This project demonstrates practical experience in:
 
 ---
 
-\<p align="center">
-&#x20; \<strong>✦ DATA · DISCOVERY · DECISIONS ✦\</strong>
-&#x20; \<br/>
-&#x20; Built with ❤️ using Python and Streamlit.
+<p align="center">
+  <strong>✦ DATA · DISCOVERY · DECISIONS ✦</strong>
+  <br/>
+  Built with ❤️ using Python and Streamlit.
+</p>
+<p align="center">
+  <sub>This is an independent educational project and is not affiliated with or endorsed by Netflix.</sub>
+</p>
 \</p>
 
 \<p align="center">
