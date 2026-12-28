@@ -203,4 +203,3 @@ This project demonstrates practical experience in:
 <p align="center">
   <sub>This is an independent educational project and is not affiliated with or endorsed by Netflix.</sub>
 </p>
-\</p>
