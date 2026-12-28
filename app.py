@@ -1296,7 +1296,7 @@ with col2:
 # ==========================================
 
 st.markdown(
-    '<div class="section-title">03 / Release Year Analysis</div>',
+    '<div class="section-title">02 / Release Year Analysis</div>',
     unsafe_allow_html=True
 )
 
